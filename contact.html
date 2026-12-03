@@ -1,0 +1,56 @@
+<!DOCTYPE html>
+<html lang="th">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>ติดต่อ | วิสุทธิ์ ปุ๊ดเงิน Portfolio</title>
+<script src="https://cdn.tailwindcss.com"></script>
+<link href="https://fonts.googleapis.com/css2?family=Prompt:wght@500;600&family=Sarabun:wght@400;500;600&display=swap" rel="stylesheet">
+<style>body{font-family:'Sarabun',sans-serif;color:#1e293b;background:#f5f9ff}.font-heading{font-family:'Prompt',sans-serif}</style>
+</head>
+<body>
+<!-- เมนูนำทาง (Navbar) ด้านบนขวา: เหมือนกันทุกหน้า -->
+<header class="sticky top-0 z-40 bg-white border-b border-blue-100">
+  <div class="max-w-6xl mx-auto px-4 py-3 flex flex-wrap items-center justify-between gap-2">
+    <a href="index.html" class="font-heading font-semibold text-blue-800 text-lg">วิสุทธิ์ ปุ๊ดเงิน</a>
+    <nav class="flex flex-wrap justify-end gap-1 ml-auto" aria-label="เมนูหลัก"><a href="index.html" class="px-3 py-2 rounded-lg text-sm font-medium transition text-slate-600 hover:bg-blue-50 hover:text-blue-800">หน้าแรก</a><a href="about.html" class="px-3 py-2 rounded-lg text-sm font-medium transition text-slate-600 hover:bg-blue-50 hover:text-blue-800">เกี่ยวกับฉัน</a><a href="projects.html" class="px-3 py-2 rounded-lg text-sm font-medium transition text-slate-600 hover:bg-blue-50 hover:text-blue-800">ผลงาน</a><a href="activities.html" class="px-3 py-2 rounded-lg text-sm font-medium transition text-slate-600 hover:bg-blue-50 hover:text-blue-800">กิจกรรม</a><a href="contact.html" aria-current="page" class="px-3 py-2 rounded-lg text-sm font-medium transition bg-blue-700 text-white">ติดต่อ</a></nav>
+  </div>
+</header>
+<main class="max-w-6xl mx-auto px-4 pt-12">
+  <h1 class="font-heading text-3xl font-semibold text-blue-900 mb-8">ติดต่อฉัน</h1>
+  <div class="grid md:grid-cols-2 gap-8">
+    <section class="bg-white rounded-2xl border border-blue-100 p-6 space-y-3">
+      <h2 class="font-heading text-xl font-medium text-blue-800">ช่องทางติดต่อ</h2>
+      <p>✉️ อีเมล: <a href="mailto:wisut.example@email.com" class="text-blue-700 hover:underline">wisut.example@email.com</a></p>
+      <p>📞 โทรศัพท์: <a href="tel:0800000000" class="text-blue-700 hover:underline">080-000-0000</a></p>
+      <p>💬 Line: @wisut.example</p>
+      <p>📷 Instagram: @wisut.example</p>
+      <p class="text-sm text-slate-400">(แก้ไขเป็นข้อมูลจริงของคุณ)</p>
+      <!-- เปลี่ยนเป็นรูป QR Code Line ของคุณ: images/qrcode.jpg -->
+      <img src="https://images.unsplash.com/photo-1595079676339-1534801ad6cf?auto=format&fit=crop&w=800&q=80" alt="QR Code Line" class="aspect-square object-cover w-40 rounded-lg border border-blue-100">
+    </section>
+    <section class="bg-white rounded-2xl border border-blue-100 p-6">
+      <h2 class="font-heading text-xl font-medium text-blue-800 mb-4">ส่งข้อความถึงฉัน</h2>
+      <form id="cf" class="space-y-4">
+        <div><label for="n" class="block text-sm font-medium mb-1">ชื่อ</label><input id="n" required class="w-full border border-blue-200 rounded-lg px-3 py-2 focus:outline-none focus:ring-2 focus:ring-blue-400"></div>
+        <div><label for="e" class="block text-sm font-medium mb-1">อีเมล</label><input id="e" type="email" required class="w-full border border-blue-200 rounded-lg px-3 py-2 focus:outline-none focus:ring-2 focus:ring-blue-400"></div>
+        <div><label for="m" class="block text-sm font-medium mb-1">ข้อความ</label><textarea id="m" rows="5" required class="w-full border border-blue-200 rounded-lg px-3 py-2 focus:outline-none focus:ring-2 focus:ring-blue-400"></textarea></div>
+        <button class="bg-blue-700 text-white font-semibold px-6 py-3 rounded-lg hover:bg-blue-800">ส่งข้อความ</button>
+        <p id="ok" class="hidden text-green-700 text-sm">ส่งข้อความเรียบร้อยแล้ว ขอบคุณที่ติดต่อมา</p>
+      </form>
+    </section>
+  </div>
+</main>
+<footer class="bg-blue-950 text-blue-100 mt-16">
+  <div class="max-w-6xl mx-auto px-4 py-8 flex flex-col md:flex-row justify-between gap-4 text-sm">
+    <div><p class="font-heading font-semibold text-white">วิสุทธิ์ ปุ๊ดเงิน</p><p>โรงเรียนเตรียมอุดมศึกษาพัฒนาการ รัชดา</p></div>
+    <nav class="flex flex-wrap gap-4" aria-label="เมนูท้ายเว็บ"><a href="index.html" class="hover:text-white">หน้าแรก</a><a href="about.html" class="hover:text-white">เกี่ยวกับฉัน</a><a href="projects.html" class="hover:text-white">ผลงาน</a><a href="activities.html" class="hover:text-white">กิจกรรม</a><a href="contact.html" class="hover:text-white">ติดต่อ</a></nav>
+  </div>
+  <p class="text-center text-xs text-blue-300 pb-6">© 2026 Student Portfolio สำหรับ TCAS รอบ Portfolio</p>
+</footer>
+<script src="js/common.js"></script>
+<script>
+cf.onsubmit=e=>{e.preventDefault();ok.classList.remove('hidden');cf.reset();};
+// หมายเหตุ: ฟอร์มนี้เป็นตัวอย่างหน้าเว็บ ยังไม่ส่งข้อมูลจริง หากต้องการรับข้อความ ให้เชื่อมกับ Formspree หรือ Google Forms
+</script>
+</body></html>

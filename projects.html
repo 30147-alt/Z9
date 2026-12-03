@@ -1,0 +1,96 @@
+<!DOCTYPE html>
+<html lang="th">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>ผลงาน | วิสุทธิ์ ปุ๊ดเงิน Portfolio</title>
+<script src="https://cdn.tailwindcss.com"></script>
+<link href="https://fonts.googleapis.com/css2?family=Prompt:wght@500;600&family=Sarabun:wght@400;500;600&display=swap" rel="stylesheet">
+<style>body{font-family:'Sarabun',sans-serif;color:#1e293b;background:#f5f9ff}.font-heading{font-family:'Prompt',sans-serif}</style>
+</head>
+<body>
+<!-- เมนูนำทาง (Navbar) ด้านบนขวา: เหมือนกันทุกหน้า -->
+<header class="sticky top-0 z-40 bg-white border-b border-blue-100">
+  <div class="max-w-6xl mx-auto px-4 py-3 flex flex-wrap items-center justify-between gap-2">
+    <a href="index.html" class="font-heading font-semibold text-blue-800 text-lg">วิสุทธิ์ ปุ๊ดเงิน</a>
+    <nav class="flex flex-wrap justify-end gap-1 ml-auto" aria-label="เมนูหลัก"><a href="index.html" class="px-3 py-2 rounded-lg text-sm font-medium transition text-slate-600 hover:bg-blue-50 hover:text-blue-800">หน้าแรก</a><a href="about.html" class="px-3 py-2 rounded-lg text-sm font-medium transition text-slate-600 hover:bg-blue-50 hover:text-blue-800">เกี่ยวกับฉัน</a><a href="projects.html" aria-current="page" class="px-3 py-2 rounded-lg text-sm font-medium transition bg-blue-700 text-white">ผลงาน</a><a href="activities.html" class="px-3 py-2 rounded-lg text-sm font-medium transition text-slate-600 hover:bg-blue-50 hover:text-blue-800">กิจกรรม</a><a href="contact.html" class="px-3 py-2 rounded-lg text-sm font-medium transition text-slate-600 hover:bg-blue-50 hover:text-blue-800">ติดต่อ</a></nav>
+  </div>
+</header>
+<main class="max-w-6xl mx-auto px-4 pt-12">
+  <h1 class="font-heading text-3xl font-semibold text-blue-900">ผลงานและโครงงาน</h1>
+  <div class="flex flex-wrap gap-2 my-6" id="filters">
+    <button data-f="all" class="fbtn px-4 py-2 rounded-full text-sm bg-blue-700 text-white">ทั้งหมด</button>
+    <button data-f="acad" class="fbtn px-4 py-2 rounded-full text-sm bg-white border border-blue-200 text-blue-800">วิชาการ</button>
+    <button data-f="act" class="fbtn px-4 py-2 rounded-full text-sm bg-white border border-blue-200 text-blue-800">กิจกรรม/สร้างสรรค์</button>
+  </div>
+  <div class="grid sm:grid-cols-2 lg:grid-cols-3 gap-6" id="grid">
+    <article class="card bg-white rounded-xl overflow-hidden border border-blue-100 flex flex-col" data-cat="acad" data-title="เครื่องกรองน้ำจากวัสดุธรรมชาติ" data-desc="โครงงานวิทยาศาสตร์ที่ทดลองใช้ถ่านกัมมันต์ ทราย และกรวด กรองน้ำคลองให้ใสขึ้น วัดค่าความขุ่นก่อนและหลัง ได้ผลดีขึ้น 70% ชนะเลิศระดับโรงเรียน">
+      <!-- เปลี่ยนเป็นภาพปกผลงาน: images/project-1.jpg -->
+      <img src="https://images.unsplash.com/photo-1532094349884-543bc11b234d?auto=format&fit=crop&w=800&q=80" alt="เครื่องกรองน้ำจากวัสดุธรรมชาติ" class="aspect-video object-cover w-full">
+      <div class="p-4 flex flex-col flex-1"><h3 class="font-heading font-medium text-blue-900">เครื่องกรองน้ำจากวัสดุธรรมชาติ</h3><p class="text-sm text-slate-500 mt-1">วิทยาศาสตร์ ปี 2568</p>
+      <button class="openModal mt-auto pt-4 text-left text-blue-700 font-medium hover:underline">ดูรายละเอียด</button></div>
+    </article>
+    <article class="card bg-white rounded-xl overflow-hidden border border-blue-100 flex flex-col" data-cat="acad" data-title="แอปจัดการเวลาอ่านหนังสือ" data-desc="เว็บแอปที่ช่วยวางตารางอ่านหนังสือและจับเวลาแบบ Pomodoro เขียนด้วย HTML, CSS และ JavaScript มีผู้ใช้ทดลอง 50 คน">
+      <!-- เปลี่ยนเป็นภาพปกผลงาน: images/project-2.jpg -->
+      <img src="https://images.unsplash.com/photo-1555949963-ff9fe0c870eb?auto=format&fit=crop&w=800&q=80" alt="แอปจัดการเวลาอ่านหนังสือ" class="aspect-video object-cover w-full">
+      <div class="p-4 flex flex-col flex-1"><h3 class="font-heading font-medium text-blue-900">แอปจัดการเวลาอ่านหนังสือ</h3><p class="text-sm text-slate-500 mt-1">เขียนโปรแกรม ปี 2568</p>
+      <button class="openModal mt-auto pt-4 text-left text-blue-700 font-medium hover:underline">ดูรายละเอียด</button></div>
+    </article>
+    <article class="card bg-white rounded-xl overflow-hidden border border-blue-100 flex flex-col" data-cat="acad" data-title="รายงานวิจัยการใช้พลังงานในโรงเรียน" data-desc="สำรวจการใช้ไฟฟ้าในอาคารเรียน วิเคราะห์ข้อมูลด้วยกราฟ และเสนอแนวทางประหยัดพลังงานต่อฝ่ายอาคารสถานที่">
+      <!-- เปลี่ยนเป็นภาพปกผลงาน: images/project-3.jpg -->
+      <img src="https://images.unsplash.com/photo-1454165804606-c3d57bc86b40?auto=format&fit=crop&w=800&q=80" alt="รายงานวิจัยการใช้พลังงานในโรงเรียน" class="aspect-video object-cover w-full">
+      <div class="p-4 flex flex-col flex-1"><h3 class="font-heading font-medium text-blue-900">รายงานวิจัยการใช้พลังงานในโรงเรียน</h3><p class="text-sm text-slate-500 mt-1">งานวิจัย ปี 2567</p>
+      <button class="openModal mt-auto pt-4 text-left text-blue-700 font-medium hover:underline">ดูรายละเอียด</button></div>
+    </article>
+    <article class="card bg-white rounded-xl overflow-hidden border border-blue-100 flex flex-col" data-cat="act" data-title="ออกแบบโปสเตอร์รณรงค์ลดขยะ" data-desc="ออกแบบโปสเตอร์และสื่อสังคมออนไลน์รณรงค์ลดขยะพลาสติก ได้รับคัดเลือกแสดงในงานวันวิชาการของโรงเรียน">
+      <!-- เปลี่ยนเป็นภาพปกผลงาน: images/project-4.jpg -->
+      <img src="https://images.unsplash.com/photo-1513364776144-60967b0f800f?auto=format&fit=crop&w=800&q=80" alt="ออกแบบโปสเตอร์รณรงค์ลดขยะ" class="aspect-video object-cover w-full">
+      <div class="p-4 flex flex-col flex-1"><h3 class="font-heading font-medium text-blue-900">ออกแบบโปสเตอร์รณรงค์ลดขยะ</h3><p class="text-sm text-slate-500 mt-1">สร้างสรรค์ ปี 2567</p>
+      <button class="openModal mt-auto pt-4 text-left text-blue-700 font-medium hover:underline">ดูรายละเอียด</button></div>
+    </article>
+    <article class="card bg-white rounded-xl overflow-hidden border border-blue-100 flex flex-col" data-cat="act" data-title="ค่ายอาสาสอนคอมพิวเตอร์น้องชนบท" data-desc="หัวหน้าโครงการสอนพื้นฐานคอมพิวเตอร์ให้นักเรียนประถม 40 คน ดูแลทีมอาสา 12 คน และจัดทำสรุปผลโครงการ">
+      <!-- เปลี่ยนเป็นภาพปกผลงาน: images/project-5.jpg -->
+      <img src="https://images.unsplash.com/photo-1559027615-cd4628902d4a?auto=format&fit=crop&w=800&q=80" alt="ค่ายอาสาสอนคอมพิวเตอร์น้องชนบท" class="aspect-video object-cover w-full">
+      <div class="p-4 flex flex-col flex-1"><h3 class="font-heading font-medium text-blue-900">ค่ายอาสาสอนคอมพิวเตอร์น้องชนบท</h3><p class="text-sm text-slate-500 mt-1">กิจกรรม ปี 2568</p>
+      <button class="openModal mt-auto pt-4 text-left text-blue-700 font-medium hover:underline">ดูรายละเอียด</button></div>
+    </article>
+    <article class="card bg-white rounded-xl overflow-hidden border border-blue-100 flex flex-col" data-cat="act" data-title="การแข่งขันนำเสนอแนวคิดนวัตกรรม" data-desc="นำทีม 4 คนนำเสนอไอเดียแอปลดอาหารเหลือทิ้ง ผ่านเข้ารอบ 10 ทีมสุดท้ายจาก 60 ทีม">
+      <!-- เปลี่ยนเป็นภาพปกผลงาน: images/project-6.jpg -->
+      <img src="https://images.unsplash.com/photo-1517048676732-d65bc937f952?auto=format&fit=crop&w=800&q=80" alt="การแข่งขันนำเสนอแนวคิดนวัตกรรม" class="aspect-video object-cover w-full">
+      <div class="p-4 flex flex-col flex-1"><h3 class="font-heading font-medium text-blue-900">การแข่งขันนำเสนอแนวคิดนวัตกรรม</h3><p class="text-sm text-slate-500 mt-1">กิจกรรม ปี 2568</p>
+      <button class="openModal mt-auto pt-4 text-left text-blue-700 font-medium hover:underline">ดูรายละเอียด</button></div>
+    </article>
+  </div>
+</main>
+<div id="modal" class="fixed inset-0 z-50 hidden bg-black/70 items-center justify-center p-4">
+  <div class="bg-white rounded-2xl max-w-2xl w-full max-h-[92vh] overflow-auto relative">
+    <button id="closeModal" class="absolute top-3 right-4 text-white text-3xl drop-shadow" aria-label="ปิด">×</button>
+    <img id="mImg" class="aspect-video object-cover w-full" alt="">
+    <div class="p-6"><h2 id="mTitle" class="font-heading text-xl font-semibold text-blue-900"></h2><p id="mDesc" class="mt-3 leading-relaxed"></p></div>
+  </div>
+</div>
+<footer class="bg-blue-950 text-blue-100 mt-16">
+  <div class="max-w-6xl mx-auto px-4 py-8 flex flex-col md:flex-row justify-between gap-4 text-sm">
+    <div><p class="font-heading font-semibold text-white">วิสุทธิ์ ปุ๊ดเงิน</p><p>โรงเรียนเตรียมอุดมศึกษาพัฒนาการ รัชดา</p></div>
+    <nav class="flex flex-wrap gap-4" aria-label="เมนูท้ายเว็บ"><a href="index.html" class="hover:text-white">หน้าแรก</a><a href="about.html" class="hover:text-white">เกี่ยวกับฉัน</a><a href="projects.html" class="hover:text-white">ผลงาน</a><a href="activities.html" class="hover:text-white">กิจกรรม</a><a href="contact.html" class="hover:text-white">ติดต่อ</a></nav>
+  </div>
+  <p class="text-center text-xs text-blue-300 pb-6">© 2026 Student Portfolio สำหรับ TCAS รอบ Portfolio</p>
+</footer>
+<script src="js/common.js"></script>
+<script>
+const cards=[...document.querySelectorAll('.card')], modal=document.getElementById('modal');
+document.querySelectorAll('.fbtn').forEach(b=>b.onclick=()=>{
+  document.querySelectorAll('.fbtn').forEach(x=>x.className='fbtn px-4 py-2 rounded-full text-sm bg-white border border-blue-200 text-blue-800');
+  b.className='fbtn px-4 py-2 rounded-full text-sm bg-blue-700 text-white';
+  cards.forEach(c=>c.classList.toggle('hidden',b.dataset.f!=='all'&&c.dataset.cat!==b.dataset.f));
+});
+const closeM=()=>{modal.classList.add('hidden');modal.classList.remove('flex')};
+cards.forEach(c=>c.querySelector('.openModal').onclick=()=>{
+  mImg.src=c.querySelector('img').src.replace('w=800','w=1400');mImg.alt=c.dataset.title;
+  mTitle.textContent=c.dataset.title;mDesc.textContent=c.dataset.desc;
+  modal.classList.remove('hidden');modal.classList.add('flex');
+});
+closeModal.onclick=closeM;modal.onclick=e=>e.target===modal&&closeM();
+document.addEventListener('keydown',e=>e.key==='Escape'&&closeM());
+</script>
+</body></html>

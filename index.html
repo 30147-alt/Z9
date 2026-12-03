@@ -1,0 +1,74 @@
+<!DOCTYPE html>
+<html lang="th">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>หน้าแรก | วิสุทธิ์ ปุ๊ดเงิน Portfolio</title>
+<script src="https://cdn.tailwindcss.com"></script>
+<link href="https://fonts.googleapis.com/css2?family=Prompt:wght@500;600&family=Sarabun:wght@400;500;600&display=swap" rel="stylesheet">
+<style>body{font-family:'Sarabun',sans-serif;color:#1e293b;background:#f5f9ff}.font-heading{font-family:'Prompt',sans-serif}</style>
+</head>
+<body>
+<!-- เมนูนำทาง (Navbar) ด้านบนขวา: เหมือนกันทุกหน้า -->
+<header class="sticky top-0 z-40 bg-white border-b border-blue-100">
+  <div class="max-w-6xl mx-auto px-4 py-3 flex flex-wrap items-center justify-between gap-2">
+    <a href="index.html" class="font-heading font-semibold text-blue-800 text-lg">วิสุทธิ์ ปุ๊ดเงิน</a>
+    <nav class="flex flex-wrap justify-end gap-1 ml-auto" aria-label="เมนูหลัก"><a href="index.html" aria-current="page" class="px-3 py-2 rounded-lg text-sm font-medium transition bg-blue-700 text-white">หน้าแรก</a><a href="about.html" class="px-3 py-2 rounded-lg text-sm font-medium transition text-slate-600 hover:bg-blue-50 hover:text-blue-800">เกี่ยวกับฉัน</a><a href="projects.html" class="px-3 py-2 rounded-lg text-sm font-medium transition text-slate-600 hover:bg-blue-50 hover:text-blue-800">ผลงาน</a><a href="activities.html" class="px-3 py-2 rounded-lg text-sm font-medium transition text-slate-600 hover:bg-blue-50 hover:text-blue-800">กิจกรรม</a><a href="contact.html" class="px-3 py-2 rounded-lg text-sm font-medium transition text-slate-600 hover:bg-blue-50 hover:text-blue-800">ติดต่อ</a></nav>
+  </div>
+</header>
+<main>
+<section class="bg-blue-900 text-white">
+  <div class="max-w-6xl mx-auto px-4 py-14 md:py-20 grid md:grid-cols-2 gap-10 items-center">
+    <div>
+      <p class="text-blue-200 mb-2">นักเรียนชั้นมัธยมศึกษาปีที่ 6</p>
+      <h1 class="font-heading text-4xl md:text-5xl font-semibold leading-tight">สวัสดีครับ ผม วิสุทธิ์ ปุ๊ดเงิน</h1>
+      <p class="mt-4 text-blue-100 text-lg max-w-md">โรงเรียนเตรียมอุดมศึกษาพัฒนาการ รัชดา<br>เป้าหมาย: คณะวิทายาศาสตร์การกีฬา สาขาวิชาการออกกำลังกาย <span class="text-blue-300">(แก้ไขเป็นคณะ/สาขาของคุณ)</span></p>
+      <div class="mt-8 flex flex-wrap gap-3">
+        <a href="projects.html" class="bg-white text-blue-900 font-semibold px-6 py-3 rounded-lg hover:bg-blue-100">ดูผลงานของฉัน</a>
+        <a href="contact.html" class="border border-white/70 px-6 py-3 rounded-lg hover:bg-white/10">ติดต่อฉัน</a>
+      </div>
+    </div>
+    <!-- เปลี่ยนเป็นรูปโปรไฟล์ของคุณ: images/Nont1.jpg -->
+    <img src="images/Nont1.jpg" alt="รูปโปรไฟล์นักเรียน" class="aspect-square object-cover rounded-2xl w-full max-w-sm mx-auto border-4 border-white/30">
+  </div>
+</section>
+
+<section class="max-w-6xl mx-auto px-4 pt-14">
+  <div class="flex items-end justify-between mb-6">
+    <h2 class="font-heading text-2xl font-semibold text-blue-900">ผลงานเด่น</h2>
+    <a href="projects.html" class="text-blue-700 hover:underline">ดูผลงานทั้งหมด</a>
+  </div>
+  <div class="grid md:grid-cols-3 gap-6">
+    <article class="bg-white rounded-xl overflow-hidden border border-blue-100">
+      <!-- เปลี่ยนเป็นภาพปกผลงานเด่นที่ 1: images/highlight-1.jpg -->
+      <img src="images/Nont0.jpg" alt="กีฬาสี : " class="aspect-video object-cover w-full">
+      <div class="p-4"><h3 class="font-heading font-medium text-blue-900">กีฬาสี : สตาฟแสตนของคณะสีปารีชาต&nbsp;</h3>
+        <p class="text-sm text-slate-600 mt-1">ลองชนะเลิศระดับ 2 โรงเรียนเตรียมอุดมศึกษาพัฒนาการรัชด&nbsp; ปีการศึกษา 2569</p>
+      </div>
+    </article>
+    <article class="bg-white rounded-xl overflow-hidden border border-blue-100">
+      <!-- เปลี่ยนเป็นภาพปกผลงานเด่นที่ 2: images/highlight-2.jpg -->
+      <img src="images/Nont4.jpg" alt="แอปพลิเคชัน" class="aspect-video object-cover w-full">
+      <div class="p-4"><h3 class="font-heading font-medium text-blue-900">Starchallenge : โชว์ความสามารถบนเวที ม.4</h3>
+        <p class="text-sm text-slate-600 mt-1">แสดงความสามารถของตัวเอง 2569</p>
+      </div>
+    </article>
+    <article class="bg-white rounded-xl overflow-hidden border border-blue-100">
+      <!-- เปลี่ยนเป็นภาพปกผลงานเด่นที่ 3: images/highlight-3.jpg -->
+      <img src="images/Nont5.jpg" alt="กิจกรรมจิตอาสา" class="aspect-video object-cover w-full">
+      <div class="p-4"><h3 class="font-heading font-medium text-blue-900">จิตอาสา : จริยธรรมมาทำความสะอาดองค์พระ</h3>
+        <p class="text-sm text-slate-600 mt-1">จิตอาสาขัดพระพุทธรูป</p>
+      </div>
+    </article>
+  </div>
+</section>
+</main>
+<footer class="bg-blue-950 text-blue-100 mt-16">
+  <div class="max-w-6xl mx-auto px-4 py-8 flex flex-col md:flex-row justify-between gap-4 text-sm">
+    <div><p class="font-heading font-semibold text-white">วิสุทธิ์ ปุ๊ดเงิน</p><p>โรงเรียนเตรียมอุดมศึกษาพัฒนาการ รัชดา</p></div>
+    <nav class="flex flex-wrap gap-4" aria-label="เมนูท้ายเว็บ"><a href="index.html" class="hover:text-white">หน้าแรก</a><a href="about.html" class="hover:text-white">เกี่ยวกับฉัน</a><a href="projects.html" class="hover:text-white">ผลงาน</a><a href="activities.html" class="hover:text-white">กิจกรรม</a><a href="contact.html" class="hover:text-white">ติดต่อ</a></nav>
+  </div>
+  <p class="text-center text-xs text-blue-300 pb-6">© 2026 Student Portfolio สำหรับ TCAS รอบ Portfolio</p>
+</footer>
+<script src="js/common.js"></script>
+</body></html>
